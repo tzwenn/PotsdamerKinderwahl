@@ -1,6 +1,6 @@
-# Potsdamer Kinderwahl
+# Potsdamer Kinderwahl (Version zur Stichwahl im Oktober 2025)
 
-Begleitend zur Landtagswahl in Brandenburg Kindern die Möglichkeiten der Mitbestimmung zeigen.
+Begleitend zu Wahlen in Brandenburg Kindern die Möglichkeiten der Mitbestimmung zeigen.
 
 Karte der Wahllokale und Ergebnisse auf [kinderwahl.de](https://kinderwahl.de).
 
